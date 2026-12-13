@@ -1,0 +1,339 @@
+10 direct
+4 4 2 2 1 53 11 cells 6 grid 6 nfails 0 seen 6 failures 0
+12 direct
+4 4 2 2 1 53 13 cells 7 grid 10 nfails 3 seen 26 failures 0
+4 4 2 2 1 53 14 cells 10 grid 10 nfails 1 seen 14 failures 0
+15 direct
+4 4 2 2 1 53 16 cells 11 grid 11 nfails 1 seen 17 failures 0
+4 4 2 2 1 53 17 cells 13 grid 17 nfails 1 seen 23 failures 0
+18 direct
+4 4 2 2 1 53 19 cells 18 grid 31 nfails 10 seen 81 failures 0
+4 4 2 2 1 53 20 cells 14 grid 14 nfails 2 seen 26 failures 0
+21 direct
+4 4 2 2 1 53 22 cells 18 grid 18 nfails 2 seen 26 failures 0
+4 4 2 2 1 53 23 cells 24 grid 42 nfails 1 seen 48 failures 0
+24 direct
+4 4 2 2 1 53 25 cells 25 grid 41 nfails 1 seen 47 failures 0
+26 direct
+27 direct
+28 direct
+4 4 2 2 1 53 29 cells 35 grid 60 nfails 4 seen 88 failures 0
+30 direct
+4 4 2 2 1 53 31 cells 49 grid 94 nfails 19 seen 220 failures 0
+4 4 2 2 1 53 32 cells 44 grid 76 nfails 7 seen 114 failures 0
+4 4 2 2 1 53 33 cells 38 grid 62 nfails 0 seen 62 failures 0
+4 4 2 2 1 53 34 cells 49 grid 83 nfails 2 seen 95 failures 0
+4 4 2 2 1 53 35 cells 59 grid 104 nfails 7 seen 154 failures 0
+36 direct
+4 4 2 2 1 53 37 cells 73 grid 185 nfails 34 seen 425 failures 0
+4 4 2 2 1 53 38 cells 59 grid 118 nfails 8 seen 183 failures 0
+4 4 2 2 1 53 39 cells 71 grid 124 nfails 0 seen 124 failures 0
+4 4 2 2 1 53 40 cells 92 grid 215 nfails 28 seen 409 failures 0
+4 4 2 2 1 53 41 cells 101 grid 247 nfails 39 seen 512 failures 0
+4 4 2 2 1 53 42 cells 70 grid 140 nfails 0 seen 140 failures 0
+4 4 2 2 1 53 43 cells 117 grid 305 nfails 55 seen 727 failures 0
+4 4 2 2 1 53 44 cells 97 grid 225 nfails 6 seen 274 failures 0
+45 direct
+4 4 2 2 1 53 46 cells 113 grid 264 nfails 29 seen 477 failures 0
+4 4 2 2 1 53 47 cells 125 grid 324 nfails 32 seen 564 failures 0
+4 4 2 2 1 53 48 cells 84 grid 168 nfails 0 seen 168 failures 0
+4 4 2 2 1 53 49 cells 146 grid 402 nfails 59 seen 900 failures 0
+4 4 2 2 1 53 50 cells 130 grid 363 nfails 8 seen 443 failures 0
+4 4 2 2 1 53 51 cells 110 grid 205 nfails 0 seen 205 failures 0
+4 4 2 2 1 53 52 cells 131 grid 305 nfails 8 seen 370 failures 0
+4 4 2 2 1 53 53 cells 147 grid 356 nfails 4 seen 391 failures 0
+54 direct
+4 4 2 2 1 53 55 cells 160 grid 451 nfails 39 seen 788 failures 0
+4 4 2 2 1 53 56 cells 149 grid 344 nfails 4 seen 380 failures 0
+4 4 2 2 1 53 57 cells 126 grid 308 nfails 0 seen 308 failures 0
+4 4 2 2 1 53 58 cells 155 grid 431 nfails 15 seen 563 failures 0
+4 4 2 2 1 53 59 cells 189 grid 528 nfails 24 seen 766 failures 0
+4 4 2 2 1 53 60 cells 113 grid 226 nfails 0 seen 226 failures 0
+4 4 2 2 1 53 61 cells 230 grid 582 nfails 35 seen 916 failures 0
+4 4 2 2 1 53 62 cells 171 grid 395 nfails 0 seen 395 failures 0
+63 direct
+4 4 2 2 1 53 64 cells 174 grid 400 nfails 11 seen 487 failures 0
+4 4 2 2 1 53 65 cells 254 grid 644 nfails 20 seen 857 failures 0
+4 4 2 2 1 53 66 cells 138 grid 276 nfails 0 seen 276 failures 0
+4 4 2 2 1 53 67 cells 271 grid 900 nfails 53 seen 1391 failures 0
+4 4 2 2 1 53 68 cells 247 grid 612 nfails 7 seen 663 failures 0
+4 4 2 2 1 53 69 cells 227 grid 539 nfails 0 seen 539 failures 0
+4 4 2 2 1 53 70 cells 201 grid 558 nfails 6 seen 605 failures 0
+4 4 2 2 1 53 71 cells 240 grid 670 nfails 1 seen 682 failures 0
+72 direct
+4 4 2 2 1 53 73 cells 308 grid 967 nfails 20 seen 1172 failures 0
+1 1 2 2 1 53 74 cells 220 grid 506 nfails 0 seen 506 failures 0
+1 1 2 2 1 53 75 cells 202 grid 493 nfails 0 seen 493 failures 0
+1 1 2 2 1 53 76 cells 239 grid 548 nfails 4 seen 563 failures 0
+1 1 2 2 1 53 77 cells 272 grid 755 nfails 7 seen 779 failures 0
+78 direct
+1 1 2 2 1 53 79 cells 277 grid 777 nfails 4 seen 793 failures 0
+80 direct
+81 direct
+82 direct
+1 1 2 2 1 53 83 cells 332 grid 851 nfails 5 seen 868 failures 0
+84 direct
+1 1 2 2 1 53 85 cells 407 grid 1326 nfails 53 seen 1515 failures 0
+1 1 2 2 1 53 86 cells 292 grid 808 nfails 2 seen 813 failures 0
+1 1 2 2 1 53 87 cells 315 grid 751 nfails 0 seen 751 failures 0
+1 1 2 2 1 53 88 cells 302 grid 834 nfails 3 seen 846 failures 0
+1 1 2 2 1 53 89 cells 428 grid 1191 nfails 4 seen 1206 failures 0
+90 direct
+1 1 2 2 1 53 91 cells 513 grid 1767 nfails 89 seen 2078 failures 0
+1 1 2 2 1 53 92 cells 415 grid 1171 nfails 5 seen 1191 failures 0
+1 1 2 2 1 53 93 cells 443 grid 1105 nfails 0 seen 1105 failures 0
+1 1 2 2 1 53 94 cells 515 grid 1745 nfails 40 seen 1885 failures 0
+1 1 2 2 1 53 95 cells 597 grid 2037 nfails 47 seen 2208 failures 0
+1 1 2 2 1 53 96 cells 435 grid 1066 nfails 0 seen 1066 failures 0
+1 1 2 2 1 53 97 cells 601 grid 2134 nfails 94 seen 2469 failures 0
+1 1 2 2 1 53 98 cells 542 grid 1575 nfails 0 seen 1575 failures 0
+1 1 2 2 1 53 99 cells 413 grid 975 nfails 0 seen 975 failures 0
+1 1 2 2 1 53 100 cells 554 grid 1611 nfails 21 seen 1683 failures 0
+1 1 2 2 1 53 101 cells 653 grid 2316 nfails 41 seen 2474 failures 0
+1 1 2 2 1 53 102 cells 481 grid 1170 nfails 0 seen 1170 failures 0
+2 1 3 3 1 61 103 cells 402 grid 1364 nfails 170 seen 3696 failures 0
+1 1 2 2 1 53 104 cells 607 grid 2047 nfails 0 seen 2047 failures 0
+1 1 2 2 1 53 105 cells 563 grid 1401 nfails 0 seen 1401 failures 0
+1 1 2 2 1 53 106 cells 602 grid 1749 nfails 6 seen 1770 failures 0
+1 1 2 2 1 53 107 cells 591 grid 1938 nfails 0 seen 1938 failures 0
+108 direct
+1 1 2 2 1 53 109 cells 819 grid 2810 nfails 75 seen 3096 failures 0
+1 1 2 2 1 53 110 cells 657 grid 2220 nfails 9 seen 2249 failures 0
+1 1 2 2 1 53 111 cells 635 grid 2080 nfails 0 seen 2080 failures 0
+1 1 2 2 1 53 112 cells 833 grid 2895 nfails 32 seen 3020 failures 0
+1 1 2 2 1 53 113 cells 913 grid 3279 nfails 61 seen 3502 failures 0
+1 1 2 2 1 53 114 cells 700 grid 2364 nfails 0 seen 2364 failures 0
+2 1 3 3 1 61 115 cells 501 grid 1852 nfails 195 seen 4798 failures 0
+1 1 2 2 1 53 116 cells 841 grid 2924 nfails 1 seen 2927 failures 0
+1 1 2 2 1 53 117 cells 676 grid 1861 nfails 0 seen 1861 failures 0
+1 1 2 2 1 53 118 cells 911 grid 3288 nfails 41 seen 3448 failures 0
+2 1 3 3 1 61 119 cells 529 grid 2078 nfails 174 seen 4706 failures 0
+1 1 2 2 1 53 120 cells 903 grid 3137 nfails 0 seen 3137 failures 0
+2 1 3 3 1 61 121 cells 603 grid 2452 nfails 342 seen 7060 failures 0
+1 1 2 2 1 53 122 cells 1145 grid 4893 nfails 17 seen 4961 failures 0
+1 1 3 3 1 53 123 cells 479 grid 1685 nfails 51 seen 2123 failures 0
+1 1 3 3 1 53 124 cells 599 grid 2424 nfails 112 seen 3321 failures 0
+1 1 3 3 1 53 125 cells 581 grid 2082 nfails 127 seen 3106 failures 0
+1 1 3 3 1 53 126 cells 414 grid 1397 nfails 5 seen 1430 failures 0
+2 1 3 3 1 61 127 cells 647 grid 2640 nfails 307 seen 7017 failures 0
+1 1 3 3 1 53 128 cells 614 grid 2489 nfails 98 seen 3285 failures 0
+1 1 3 3 1 53 129 cells 519 grid 1903 nfails 53 seen 2348 failures 0
+1 1 3 3 1 53 130 cells 650 grid 2776 nfails 150 seen 3973 failures 0
+1 1 3 3 1 53 131 cells 690 grid 2627 nfails 162 seen 3826 failures 0
+1 1 3 3 1 53 132 cells 539 grid 1867 nfails 1 seen 1876 failures 0
+1 1 3 3 1 53 133 cells 708 grid 2803 nfails 156 seen 4035 failures 0
+1 1 3 3 1 53 134 cells 578 grid 2077 nfails 16 seen 2200 failures 0
+135 direct
+1 1 3 3 1 53 136 cells 568 grid 2048 nfails 82 seen 2668 failures 0
+1 1 3 3 1 53 137 cells 727 grid 2872 nfails 148 seen 4017 failures 0
+1 1 3 3 1 53 138 cells 582 grid 2020 nfails 9 seen 2099 failures 0
+1 1 3 3 1 53 139 cells 858 grid 3494 nfails 264 seen 5562 failures 0
+1 1 3 3 1 53 140 cells 812 grid 3311 nfails 87 seen 4013 failures 0
+1 1 3 3 1 53 141 cells 668 grid 2234 nfails 38 seen 2518 failures 0
+1 1 3 3 1 53 142 cells 723 grid 3088 nfails 104 seen 3934 failures 0
+1 1 3 3 1 53 143 cells 799 grid 3056 nfails 99 seen 3877 failures 0
+1 1 3 3 1 53 144 cells 536 grid 1802 nfails 0 seen 1802 failures 0
+2 1 3 3 1 61 145 cells 924 grid 3778 nfails 251 seen 7604 failures 0
+1 1 3 3 1 53 146 cells 833 grid 3394 nfails 98 seen 4126 failures 0
+1 1 3 3 1 53 147 cells 722 grid 2593 nfails 45 seen 2972 failures 0
+1 1 3 3 1 53 148 cells 888 grid 3789 nfails 142 seen 4910 failures 0
+1 1 3 3 1 53 149 cells 885 grid 3861 nfails 158 seen 5153 failures 0
+1 1 3 3 1 53 150 cells 785 grid 2779 nfails 12 seen 2865 failures 0
+1 1 3 3 1 53 151 cells 961 grid 3897 nfails 212 seen 5529 failures 0
+1 1 3 3 1 53 152 cells 800 grid 3237 nfails 16 seen 3369 failures 0
+1 1 3 3 1 53 153 cells 657 grid 1931 nfails 5 seen 1968 failures 0
+1 1 3 3 1 53 154 cells 833 grid 3265 nfails 79 seen 3917 failures 0
+1 1 3 3 1 53 155 cells 888 grid 3584 nfails 130 seen 4589 failures 0
+1 1 3 3 1 53 156 cells 700 grid 2422 nfails 8 seen 2481 failures 0
+1 1 3 3 1 53 157 cells 1021 grid 4168 nfails 159 seen 5439 failures 0
+1 1 3 3 1 53 158 cells 858 grid 3470 nfails 24 seen 3655 failures 0
+1 1 3 3 1 53 159 cells 709 grid 2400 nfails 10 seen 2478 failures 0
+1 1 3 3 1 53 160 cells 735 grid 2644 nfails 21 seen 2795 failures 0
+1 1 3 3 1 53 161 cells 809 grid 2714 nfails 20 seen 2870 failures 0
+162 direct
+1 1 3 3 1 53 163 cells 945 grid 4190 nfails 117 seen 5140 failures 0
+1 1 3 3 1 53 164 cells 803 grid 2889 nfails 19 seen 3044 failures 0
+1 1 3 3 1 53 165 cells 829 grid 2777 nfails 11 seen 2859 failures 0
+1 1 3 3 1 53 166 cells 916 grid 3700 nfails 74 seen 4251 failures 0
+1 1 3 3 1 53 167 cells 1027 grid 4499 nfails 98 seen 5284 failures 0
+1 1 3 3 1 53 168 cells 808 grid 2793 nfails 3 seen 2819 failures 0
+1 1 3 3 1 53 169 cells 1182 grid 5033 nfails 125 seen 6061 failures 0
+1 1 3 3 1 53 170 cells 940 grid 3674 nfails 17 seen 3807 failures 0
+1 1 3 3 1 53 171 cells 773 grid 2506 nfails 2 seen 2524 failures 0
+1 1 3 3 1 53 172 cells 988 grid 3987 nfails 60 seen 4449 failures 0
+1 1 3 3 1 53 173 cells 1228 grid 5238 nfails 125 seen 6273 failures 0
+1 1 3 3 1 53 174 cells 1002 grid 3539 nfails 9 seen 3604 failures 0
+1 1 3 3 1 53 175 cells 1337 grid 5687 nfails 232 seen 7474 failures 0
+1 1 3 3 1 53 176 cells 1274 grid 5414 nfails 36 seen 5717 failures 0
+1 1 3 3 1 53 177 cells 995 grid 3623 nfails 13 seen 3729 failures 0
+1 1 3 3 1 53 178 cells 1195 grid 5099 nfails 58 seen 5565 failures 0
+1 1 3 3 1 53 179 cells 1124 grid 4799 nfails 41 seen 5100 failures 0
+1 1 3 3 1 53 180 cells 747 grid 2505 nfails 0 seen 2505 failures 0
+1 1 3 3 1 53 181 cells 1300 grid 5915 nfails 133 seen 6980 failures 0
+1 1 3 3 1 53 182 cells 1218 grid 5069 nfails 30 seen 5297 failures 0
+1 1 3 3 1 53 183 cells 1051 grid 3839 nfails 16 seen 3970 failures 0
+1 1 3 3 1 53 184 cells 1212 grid 5170 nfails 61 seen 5622 failures 0
+1 1 3 3 1 53 185 cells 1331 grid 5407 nfails 43 seen 5768 failures 0
+1 1 3 3 1 53 186 cells 939 grid 3246 nfails 4 seen 3281 failures 0
+1 1 3 3 1 53 187 cells 1367 grid 5817 nfails 70 seen 6393 failures 0
+1 1 3 3 1 53 188 cells 946 grid 3398 nfails 5 seen 3437 failures 0
+189 direct
+1 1 3 3 1 53 190 cells 984 grid 3538 nfails 19 seen 3679 failures 0
+1 1 3 3 1 53 191 cells 1400 grid 5988 nfails 52 seen 6412 failures 0
+1 1 3 3 1 53 192 cells 1008 grid 3481 nfails 3 seen 3506 failures 0
+1 1 3 3 1 53 193 cells 1535 grid 6671 nfails 138 seen 7734 failures 0
+1 1 3 3 1 53 194 cells 1332 grid 5941 nfails 25 seen 6126 failures 0
+1 1 3 3 1 53 195 cells 1144 grid 4473 nfails 9 seen 4549 failures 0
+1 1 3 3 1 53 196 cells 1378 grid 5874 nfails 33 seen 6126 failures 0
+1 1 3 3 1 53 197 cells 1496 grid 6082 nfails 32 seen 6336 failures 0
+1 1 3 3 1 53 198 cells 864 grid 2898 nfails 2 seen 2913 failures 0
+1 1 3 3 1 53 199 cells 1641 grid 7422 nfails 149 seen 8581 failures 0
+1 1 3 3 1 53 200 cells 1570 grid 6663 nfails 27 seen 6870 failures 0
+1 1 3 3 1 53 201 cells 1376 grid 5587 nfails 17 seen 5727 failures 0
+1 1 3 3 1 53 202 cells 1660 grid 7652 nfails 59 seen 8134 failures 0
+1 1 3 3 1 53 203 cells 1712 grid 7242 nfails 63 seen 7718 failures 0
+1 1 3 3 1 53 204 cells 1273 grid 5433 nfails 5 seen 5470 failures 0
+1 1 3 3 1 53 205 cells 1763 grid 7625 nfails 77 seen 8263 failures 0
+1 1 3 3 1 53 206 cells 1489 grid 6348 nfails 17 seen 6481 failures 0
+1 1 3 3 1 53 207 cells 1096 grid 3867 nfails 2 seen 3881 failures 0
+1 1 3 3 1 53 208 cells 1478 grid 6126 nfails 32 seen 6364 failures 0
+1 1 3 3 1 53 209 cells 1645 grid 7478 nfails 61 seen 7947 failures 0
+1 1 3 3 1 53 210 cells 1332 grid 4690 nfails 4 seen 4725 failures 0
+1 1 4 4 1 53 211 cells 1158 grid 5325 nfails 174 seen 7732 failures 0
+1 1 4 4 1 53 212 cells 992 grid 4415 nfails 38 seen 4916 failures 0
+1 1 4 4 1 53 213 cells 792 grid 2849 nfails 22 seen 3133 failures 0
+1 1 4 4 1 53 214 cells 851 grid 3435 nfails 35 seen 3856 failures 0
+1 1 4 4 1 53 215 cells 929 grid 3776 nfails 29 seen 4206 failures 0
+216 direct
+1 1 4 4 1 53 217 cells 1156 grid 4954 nfails 104 seen 6436 failures 0
+1 1 4 4 1 53 218 cells 903 grid 3523 nfails 29 seen 3930 failures 0
+1 1 4 4 1 53 219 cells 816 grid 3211 nfails 22 seen 3486 failures 0
+1 1 4 4 1 53 220 cells 993 grid 4114 nfails 75 seen 5074 failures 0
+1 1 4 4 1 53 221 cells 1103 grid 5018 nfails 104 seen 6487 failures 0
+1 1 8 8 1 70 222 cells 269 grid 921 nfails 74 seen 4716 failures 0
+1 1 4 4 1 53 223 cells 1228 grid 5345 nfails 126 seen 7147 failures 0
+1 1 4 4 1 53 224 cells 933 grid 3641 nfails 16 seen 3849 failures 0
+1 1 8 8 1 70 225 cells 257 grid 826 nfails 80 seen 4802 failures 0
+1 1 4 4 1 53 226 cells 915 grid 3570 nfails 30 seen 3953 failures 0
+1 1 4 4 1 53 227 cells 1145 grid 5209 nfails 103 seen 6579 failures 0
+1 1 8 8 1 70 228 cells 284 grid 976 nfails 69 seen 4569 failures 0
+1 1 4 4 1 53 229 cells 1309 grid 6007 nfails 124 seen 7719 failures 0
+1 1 4 4 1 53 230 cells 1111 grid 4725 nfails 18 seen 4963 failures 0
+1 1 4 4 1 53 231 cells 944 grid 3391 nfails 18 seen 3631 failures 0
+1 1 4 4 1 53 232 cells 952 grid 3834 nfails 31 seen 4228 failures 0
+1 1 4 4 1 53 233 cells 1047 grid 4482 nfails 32 seen 4893 failures 0
+234 direct
+1 1 4 4 1 53 235 cells 1296 grid 5544 nfails 62 seen 6403 failures 0
+1 1 8 8 1 70 236 cells 297 grid 1070 nfails 73 seen 4076 failures 0
+1 1 8 8 1 70 237 cells 318 grid 1073 nfails 64 seen 4018 failures 0
+1 1 8 8 1 70 238 cells 306 grid 1099 nfails 61 seen 3946 failures 0
+1 1 4 4 1 53 239 cells 1082 grid 4765 nfails 33 seen 5180 failures 0
+240 direct
+1 1 8 8 1 70 241 cells 375 grid 1658 nfails 112 seen 7147 failures 0
+242 direct
+243 direct
+244 direct
+1 1 8 8 1 70 245 cells 365 grid 1611 nfails 128 seen 7807 failures 0
+246 direct
+1 1 5 5 1 53 247 cells 995 grid 4328 nfails 122 seen 6926 failures 0
+1 1 8 8 1 70 248 cells 314 grid 1168 nfails 95 seen 6010 failures 0
+1 1 8 8 1 70 249 cells 340 grid 1226 nfails 97 seen 5873 failures 0
+1 1 8 8 1 70 250 cells 326 grid 1216 nfails 105 seen 6344 failures 0
+1 1 5 5 1 53 251 cells 899 grid 3670 nfails 74 seen 5153 failures 0
+252 direct
+1 1 5 5 1 53 253 cells 1024 grid 4746 nfails 132 seen 7512 failures 0
+1 1 8 8 1 70 254 cells 440 grid 1784 nfails 141 seen 8826 failures 0
+1 1 8 8 1 70 255 cells 421 grid 1718 nfails 164 seen 9432 failures 0
+1 1 5 5 1 53 256 cells 1027 grid 4446 nfails 86 seen 6325 failures 0
+1 1 5 5 1 53 257 cells 1120 grid 5143 nfails 173 seen 8866 failures 0
+1 1 8 8 1 70 258 cells 371 grid 1296 nfails 85 seen 5023 failures 0
+1 1 5 5 1 53 259 cells 1167 grid 5183 nfails 221 seen 9626 failures 0
+1 1 8 8 1 70 260 cells 435 grid 1783 nfails 105 seen 6474 failures 0
+1 1 8 8 1 70 261 cells 310 grid 1143 nfails 87 seen 5057 failures 0
+1 1 8 8 1 70 262 cells 444 grid 1825 nfails 122 seen 7471 failures 0
+1 1 5 5 1 53 263 cells 1141 grid 5221 nfails 133 seen 8046 failures 0
+1 1 8 8 1 70 264 cells 396 grid 1388 nfails 51 seen 4075 failures 0
+1 1 5 5 1 53 265 cells 1280 grid 6319 nfails 194 seen 10392 failures 0
+1 1 5 5 1 53 266 cells 1101 grid 4761 nfails 47 seen 5718 failures 0
+1 1 8 8 1 70 267 cells 442 grid 1752 nfails 112 seen 7757 failures 0
+1 1 8 8 1 70 268 cells 470 grid 1955 nfails 96 seen 6554 failures 0
+1 1 8 8 1 70 269 cells 501 grid 2164 nfails 173 seen 10708 failures 0
+270 direct
+1 1 5 5 1 53 271 cells 1280 grid 6135 nfails 119 seen 8693 failures 0
+1 1 8 8 1 70 272 cells 459 grid 2053 nfails 131 seen 7902 failures 0
+1 1 8 8 1 70 273 cells 497 grid 2127 nfails 184 seen 10938 failures 0
+1 1 5 5 1 61 274 cells 1281 grid 5621 nfails 117 seen 8078 failures 0
+1 1 5 5 1 53 275 cells 1310 grid 6236 nfails 216 seen 10709 failures 0
+1 1 8 8 1 70 276 cells 491 grid 2073 nfails 84 seen 6136 failures 0
+1 1 5 5 1 53 277 cells 1451 grid 6977 nfails 214 seen 11636 failures 0
+1 1 5 5 1 53 278 cells 1262 grid 5449 nfails 46 seen 6398 failures 0
+1 1 8 8 1 70 279 cells 478 grid 1888 nfails 139 seen 9196 failures 0
+1 1 5 5 1 75 280 cells 1304 grid 5961 nfails 136 seen 8922 failures 0
+1 1 5 5 1 53 281 cells 1536 grid 7377 nfails 201 seen 11754 failures 0
+1 1 5 5 1 53 282 cells 1210 grid 5583 nfails 31 seen 6229 failures 0
+1 1 5 5 1 53 283 cells 1627 grid 8180 nfails 314 seen 14529 failures 0
+1 1 5 5 1 53 284 cells 1565 grid 7758 nfails 97 seen 9750 failures 0
+1 1 5 5 1 53 285 cells 1288 grid 5552 nfails 69 seen 7030 failures 0
+1 1 5 5 1 53 286 cells 1488 grid 7576 nfails 117 seen 10050 failures 0
+1 1 5 5 1 53 287 cells 1456 grid 6931 nfails 111 seen 9318 failures 0
+1 1 8 8 1 70 288 cells 450 grid 1917 nfails 58 seen 5005 failures 0
+1 1 5 5 1 53 289 cells 1610 grid 8472 nfails 248 seen 13802 failures 0
+1 1 5 5 1 53 290 cells 1549 grid 7642 nfails 99 seen 9753 failures 0
+1 1 5 5 1 61 291 cells 1311 grid 5638 nfails 84 seen 7342 failures 0
+1 1 5 5 1 61 292 cells 1510 grid 7816 nfails 126 seen 10428 failures 0
+1 1 5 5 1 61 293 cells 1606 grid 7706 nfails 164 seen 11318 failures 0
+1 1 8 8 1 70 294 cells 611 grid 2627 nfails 88 seen 6841 failures 0
+1 1 5 5 1 61 295 cells 1634 grid 7954 nfails 186 seen 12155 failures 0
+1 1 8 8 1 70 296 cells 619 grid 2853 nfails 112 seen 8052 failures 0
+1 1 8 8 1 70 297 cells 439 grid 1584 nfails 83 seen 5179 failures 0
+1 1 8 8 1 70 298 cells 593 grid 2738 nfails 168 seen 10738 failures 0
+1 1 5 5 1 61 299 cells 1622 grid 7800 nfails 186 seen 11594 failures 0
+1 1 5 5 1 61 301 cells 1817 grid 9390 nfails 248 seen 14627 failures 0
+1 1 5 5 1 61 302 cells 1624 grid 8539 nfails 79 seen 10190 failures 0
+1 1 5 5 1 61 303 cells 1441 grid 6209 nfails 62 seen 7497 failures 0
+1 1 5 5 1 61 304 cells 1658 grid 8446 nfails 92 seen 10438 failures 0
+1 1 5 5 1 64 305 cells 1632 grid 8025 nfails 113 seen 10504 failures 0
+1 1 5 5 1 64 307 cells 1835 grid 9480 nfails 251 seen 14610 failures 0
+1 1 5 5 1 64 308 cells 1642 grid 8639 nfails 106 seen 10784 failures 0
+1 1 5 5 1 53 309 cells 1465 grid 6724 nfails 62 seen 8047 failures 0
+1 1 5 5 1 64 310 cells 1829 grid 9717 nfails 117 seen 12201 failures 0
+1 1 5 5 1 64 311 cells 1812 grid 9501 nfails 183 seen 13538 failures 0
+1 1 5 5 1 64 313 cells 1974 grid 9807 nfails 226 seen 14853 failures 0
+1 1 5 5 1 64 317 cells 1831 grid 9189 nfails 145 seen 12343 failures 0
+1 1 5 5 1 64 319 cells 2011 grid 10109 nfails 175 seen 13954 failures 0
+324 direct
+1 1 5 5 1 64 329 cells 2000 grid 10479 nfails 123 seen 13175 failures 0
+1 1 5 5 1 64 331 cells 2195 grid 11327 nfails 204 seen 15800 failures 0
+1 1 5 5 1 64 335 cells 2213 grid 11693 nfails 182 seen 15720 failures 0
+1 1 5 5 1 64 337 cells 2448 grid 13180 nfails 260 seen 18956 failures 0
+1 1 5 5 1 64 338 cells 2348 grid 12733 nfails 106 seen 14996 failures 0
+1 1 5 5 1 64 339 cells 1950 grid 9626 nfails 76 seen 11229 failures 0
+1 1 5 5 1 64 340 cells 2269 grid 12150 nfails 123 seen 14669 failures 0
+1 1 5 5 1 64 341 cells 2086 grid 10921 nfails 117 seen 13368 failures 0
+1 1 5 5 1 64 343 cells 2458 grid 13286 nfails 208 seen 17816 failures 0
+1 1 5 5 1 64 346 cells 2438 grid 13221 nfails 127 seen 15901 failures 0
+1 1 5 5 1 64 347 cells 2421 grid 12745 nfails 139 seen 15693 failures 0
+1 1 5 5 1 64 349 cells 2350 grid 12557 nfails 154 seen 15863 failures 0
+1 1 5 5 1 64 353 cells 2451 grid 13128 nfails 182 seen 17206 failures 0
+1 1 5 5 1 75 355 cells 2877 grid 15423 nfails 315 seen 22280 failures 0
+1 1 5 5 1 64 356 cells 2647 grid 14435 nfails 112 seen 16739 failures 0
+1 1 5 5 1 64 357 cells 2243 grid 11215 nfails 91 seen 13089 failures 0
+1 1 5 5 1 64 358 cells 2705 grid 14736 nfails 126 seen 17435 failures 0
+1 1 5 5 1 64 359 cells 2506 grid 13370 nfails 124 seen 16049 failures 0
+1 1 5 5 1 75 361 cells 2928 grid 15854 nfails 311 seen 22584 failures 0
+1 1 5 5 1 64 362 cells 3004 grid 16303 nfails 131 seen 19059 failures 0
+1 1 5 5 1 64 363 cells 2594 grid 13343 nfails 102 seen 15469 failures 0
+2 1 5 5 1 71 364 cells 2980 grid 17559 nfails 209 seen 25986 failures 0
+1 1 5 5 1 53 365 cells 2950 grid 15407 nfails 168 seen 18802 failures 0
+1 1 5 5 1 64 367 cells 3002 grid 16247 nfails 256 seen 21925 failures 0
+1 1 5 5 1 64 368 cells 2879 grid 15873 nfails 80 seen 17582 failures 0
+1 1 5 5 1 75 370 cells 2939 grid 16202 nfails 194 seen 20383 failures 0
+1 1 5 5 1 64 371 cells 2930 grid 16111 nfails 207 seen 20546 failures 0
+1 1 5 5 1 75 373 cells 3051 grid 16639 nfails 348 seen 23801 failures 0
+1 1 5 5 1 64 374 cells 3111 grid 17258 nfails 98 seen 19327 failures 0
+1 1 5 5 1 75 382 cells 3236 grid 18137 nfails 169 seen 21563 failures 0
+1 1 5 5 1 64 383 cells 3223 grid 16828 nfails 154 seen 19934 failures 0
+1 1 5 5 1 64 385 cells 3277 grid 17730 nfails 187 seen 21741 failures 0
+1 1 5 5 1 64 389 cells 3253 grid 17436 nfails 184 seen 21283 failures 0
+2 1 5 5 1 71 391 cells 3553 grid 20497 nfails 272 seen 32047 failures 0
+1 1 5 5 1 53 392 cells 3436 grid 20476 nfails 79 seen 22145 failures 0

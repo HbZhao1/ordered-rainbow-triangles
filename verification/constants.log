@@ -1,0 +1,4 @@
+Constants and coverage checked.
+Orders 1-9 by Erdős and Hajnal. Orders 10-448: 100 class-size checks, 35 direct, 304 vertex inequality.
+Orders 449-999: 551 class-size checks. Orders 1000 and up: uniform estimates.
+Uncovered orders: 0.
