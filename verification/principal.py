@@ -1,4 +1,4 @@
-"""Exact checks for the endpoint estimates and the two quadratic minima in Section 3.
+"""Exact checks for the endpoint estimates and the two quadratic minima in Section 5.1 (Lemma 5.2).
 No subdivision or floating-point arithmetic is used. Run with assertions enabled.
 """
 from fractions import Fraction as Q

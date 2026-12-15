@@ -1,4 +1,4 @@
-"""Run inside the evidence directory with Python 3.10+ and assertions enabled."""
+"""Run inside the verification directory with Python 3.10+ and assertions enabled."""
 from fractions import Fraction as Q
 import re
 from pathlib import Path
@@ -97,6 +97,6 @@ for n,line in zip(orders,rows):
 assert (direct,linear)==(35,304)
 assert (groups,refinements,tests)==(1373839, 24041, 1871963)
 print('Constants and coverage checked.')
-print('Orders 1-9 by Erdős and Hajnal. Orders 10-448:',len(cls),'class-size checks,',direct,'direct,',linear,'vertex inequality.')
+print('Orders 1-9 covered by Lemma 2.4. Orders 10-448:',len(cls),'class-size checks,',direct,'direct,',linear,'vertex inequality.')
 print('Orders 449-999: 551 class-size checks. Orders 1000 and up: uniform estimates.')
 print('Uncovered orders: 0.')
